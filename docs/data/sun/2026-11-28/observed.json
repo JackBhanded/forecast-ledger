@@ -1,0 +1,11 @@
+{
+ "date": "2026-11-28",
+ "domain": "sun",
+ "kp_daily_max": null,
+ "kp_bins": [],
+ "g1plus_storm_occurred": null,
+ "flare_m_occurred": false,
+ "flare_x_occurred": false,
+ "largest_flare": "C2.1",
+ "fetched_utc": "2026-11-29T07:49:50.725538+00:00"
+}
