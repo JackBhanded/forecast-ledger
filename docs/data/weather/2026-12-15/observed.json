@@ -5,13 +5,13 @@
   "pune": {
    "precipitation_sum_mm": 0.0,
    "rain_event_occurred": false,
-   "tmax_c": 30.6
+   "tmax_c": 31.0
   },
   "kalaburagi": {
    "precipitation_sum_mm": 0.0,
    "rain_event_occurred": false,
-   "tmax_c": 30.5
+   "tmax_c": 30.7
   }
  },
- "fetched_utc": "2026-12-15T19:45:11.706261+00:00"
+ "fetched_utc": "2026-12-16T11:51:40.071027+00:00"
 }

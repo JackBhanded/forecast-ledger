@@ -20,7 +20,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "best_match: max 31.9\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -42,7 +42,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "ecmwf_ifs025: max 32.1\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -64,7 +64,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "gfs_seamless: max 30.5\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -86,7 +86,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "icon_seamless: max 30.6\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -108,7 +108,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "best_match: max 32.4\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -130,7 +130,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "ecmwf_ifs025: max 32.7\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "PARTIAL"
   },
   {
@@ -152,7 +152,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "gfs_seamless: max 32.5\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -174,7 +174,7 @@
    "lead_days": 3,
    "type": "MODEL",
    "statement": "icon_seamless: max 32.7\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "PARTIAL"
   },
   {
@@ -196,7 +196,7 @@
    "lead_days": 2,
    "type": "MODEL",
    "statement": "best_match: max 31.7\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -218,7 +218,7 @@
    "lead_days": 2,
    "type": "MODEL",
    "statement": "best_match: max 32.1\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -240,7 +240,7 @@
    "lead_days": 2,
    "type": "MODEL",
    "statement": "ecmwf_ifs025: max 32.5\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -262,7 +262,7 @@
    "lead_days": 2,
    "type": "MODEL",
    "statement": "gfs_seamless: max 32.1\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -284,7 +284,7 @@
    "lead_days": 2,
    "type": "MODEL",
    "statement": "icon_seamless: max 32.5\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -306,7 +306,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "best_match: max 31.2\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -328,7 +328,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "ecmwf_ifs025: max 31.6\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -350,7 +350,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "gfs_seamless: max 30.9\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -372,7 +372,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "icon_seamless: max 29.4\u00b0C, Pune, Maharashtra, 2026-12-15",
-   "observed_value": 30.6,
+   "observed_value": 31.0,
    "verdict": "HIT"
   },
   {
@@ -394,7 +394,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "best_match: max 31.5\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -416,7 +416,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "ecmwf_ifs025: max 32.1\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -438,7 +438,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "gfs_seamless: max 31.6\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   },
   {
@@ -460,7 +460,7 @@
    "lead_days": 1,
    "type": "MODEL",
    "statement": "icon_seamless: max 32.5\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-15",
-   "observed_value": 30.5,
+   "observed_value": 30.7,
    "verdict": "HIT"
   }
  ]
