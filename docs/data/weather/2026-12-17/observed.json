@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-17",
+ "domain": "weather",
+ "locations": {
+  "pune": {
+   "precipitation_sum_mm": 0.0,
+   "rain_event_occurred": false,
+   "tmax_c": 32.0
+  },
+  "kalaburagi": {
+   "precipitation_sum_mm": 0.0,
+   "rain_event_occurred": false,
+   "tmax_c": 31.3
+  }
+ },
+ "fetched_utc": "2026-12-18T05:44:50.382065+00:00"
+}
