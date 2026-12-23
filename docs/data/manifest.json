@@ -1,6 +1,13 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "domains": [
+    "sun",
+    "weather"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "domains": [
     "sun",
