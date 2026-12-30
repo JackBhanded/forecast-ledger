@@ -1,0 +1,793 @@
+{
+ "date": "2026-12-30",
+ "domain": "weather",
+ "snapshot_utc": "2026-12-30T06:58:58.769830+00:00",
+ "claims": [
+  {
+   "id": "wx-2026-12-31-pune-best_match-rainprob",
+   "source": "best_match",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "best_match: 0% rain chance, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-pune-best_match-tmax",
+   "source": "best_match",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 32.4,
+   "statement": "best_match: max 32.4\u00b0C, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-pune-best_match-rainprob",
+   "source": "best_match",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "best_match: 0% rain chance, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-pune-best_match-tmax",
+   "source": "best_match",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 31.8,
+   "statement": "best_match: max 31.8\u00b0C, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-pune-best_match-rainprob",
+   "source": "best_match",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "best_match: 0% rain chance, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-pune-best_match-tmax",
+   "source": "best_match",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 32.0,
+   "statement": "best_match: max 32.0\u00b0C, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-pune-ecmwf_ifs025-rainprob",
+   "source": "ecmwf_ifs025",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "ecmwf_ifs025: 0% rain chance, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-pune-ecmwf_ifs025-tmax",
+   "source": "ecmwf_ifs025",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 31.7,
+   "statement": "ecmwf_ifs025: max 31.7\u00b0C, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-pune-ecmwf_ifs025-rainprob",
+   "source": "ecmwf_ifs025",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "ecmwf_ifs025: 0% rain chance, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-pune-ecmwf_ifs025-tmax",
+   "source": "ecmwf_ifs025",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 31.9,
+   "statement": "ecmwf_ifs025: max 31.9\u00b0C, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-pune-ecmwf_ifs025-rainprob",
+   "source": "ecmwf_ifs025",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "ecmwf_ifs025: 0% rain chance, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-pune-ecmwf_ifs025-tmax",
+   "source": "ecmwf_ifs025",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 32.0,
+   "statement": "ecmwf_ifs025: max 32.0\u00b0C, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-pune-gfs_seamless-rainprob",
+   "source": "gfs_seamless",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "gfs_seamless: 0% rain chance, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-pune-gfs_seamless-tmax",
+   "source": "gfs_seamless",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 32.0,
+   "statement": "gfs_seamless: max 32.0\u00b0C, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-pune-gfs_seamless-rainprob",
+   "source": "gfs_seamless",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "gfs_seamless: 0% rain chance, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-pune-gfs_seamless-tmax",
+   "source": "gfs_seamless",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 32.5,
+   "statement": "gfs_seamless: max 32.5\u00b0C, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-pune-gfs_seamless-rainprob",
+   "source": "gfs_seamless",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "gfs_seamless: 0% rain chance, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-pune-gfs_seamless-tmax",
+   "source": "gfs_seamless",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 32.6,
+   "statement": "gfs_seamless: max 32.6\u00b0C, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-pune-icon_seamless-rainprob",
+   "source": "icon_seamless",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "icon_seamless: 0% rain chance, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-pune-icon_seamless-tmax",
+   "source": "icon_seamless",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 31.0,
+   "statement": "icon_seamless: max 31.0\u00b0C, Pune, Maharashtra, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-pune-icon_seamless-rainprob",
+   "source": "icon_seamless",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "icon_seamless: 0% rain chance, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-pune-icon_seamless-tmax",
+   "source": "icon_seamless",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 31.0,
+   "statement": "icon_seamless: max 31.0\u00b0C, Pune, Maharashtra, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-pune-icon_seamless-rainprob",
+   "source": "icon_seamless",
+   "location": "pune",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "icon_seamless: 0% rain chance, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-pune-icon_seamless-tmax",
+   "source": "icon_seamless",
+   "location": "pune",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 30.4,
+   "statement": "icon_seamless: max 30.4\u00b0C, Pune, Maharashtra, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-best_match-rainprob",
+   "source": "best_match",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "best_match: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-best_match-tmax",
+   "source": "best_match",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 31.4,
+   "statement": "best_match: max 31.4\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-best_match-rainprob",
+   "source": "best_match",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "best_match: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-best_match-tmax",
+   "source": "best_match",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 31.8,
+   "statement": "best_match: max 31.8\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-best_match-rainprob",
+   "source": "best_match",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "best_match: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-best_match-tmax",
+   "source": "best_match",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 31.6,
+   "statement": "best_match: max 31.6\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-ecmwf_ifs025-rainprob",
+   "source": "ecmwf_ifs025",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "ecmwf_ifs025: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-ecmwf_ifs025-tmax",
+   "source": "ecmwf_ifs025",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 32.3,
+   "statement": "ecmwf_ifs025: max 32.3\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-ecmwf_ifs025-rainprob",
+   "source": "ecmwf_ifs025",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "ecmwf_ifs025: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-ecmwf_ifs025-tmax",
+   "source": "ecmwf_ifs025",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 32.4,
+   "statement": "ecmwf_ifs025: max 32.4\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-ecmwf_ifs025-rainprob",
+   "source": "ecmwf_ifs025",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "ecmwf_ifs025: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-ecmwf_ifs025-tmax",
+   "source": "ecmwf_ifs025",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 32.0,
+   "statement": "ecmwf_ifs025: max 32.0\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-gfs_seamless-rainprob",
+   "source": "gfs_seamless",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "gfs_seamless: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-gfs_seamless-tmax",
+   "source": "gfs_seamless",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 32.8,
+   "statement": "gfs_seamless: max 32.8\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-gfs_seamless-rainprob",
+   "source": "gfs_seamless",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "gfs_seamless: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-gfs_seamless-tmax",
+   "source": "gfs_seamless",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 33.0,
+   "statement": "gfs_seamless: max 33.0\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-gfs_seamless-rainprob",
+   "source": "gfs_seamless",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "gfs_seamless: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-gfs_seamless-tmax",
+   "source": "gfs_seamless",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 33.6,
+   "statement": "gfs_seamless: max 33.6\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-icon_seamless-rainprob",
+   "source": "icon_seamless",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "probability": 0.0,
+   "statement": "icon_seamless: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2026-12-31-kalaburagi-icon_seamless-tmax",
+   "source": "icon_seamless",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2026-12-31",
+   "lead_days": 1,
+   "predicted_value": 32.9,
+   "statement": "icon_seamless: max 32.9\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2026-12-31"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-icon_seamless-rainprob",
+   "source": "icon_seamless",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "probability": 0.0,
+   "statement": "icon_seamless: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-01-kalaburagi-icon_seamless-tmax",
+   "source": "icon_seamless",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-01",
+   "lead_days": 2,
+   "predicted_value": 33.1,
+   "statement": "icon_seamless: max 33.1\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-01"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-icon_seamless-rainprob",
+   "source": "icon_seamless",
+   "location": "kalaburagi",
+   "type": "PROB",
+   "metric": "rain_event",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "probability": 0.0,
+   "statement": "icon_seamless: 0% rain chance, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  },
+  {
+   "id": "wx-2027-01-02-kalaburagi-icon_seamless-tmax",
+   "source": "icon_seamless",
+   "location": "kalaburagi",
+   "type": "MODEL",
+   "metric": "tmax_c",
+   "target_date": "2027-01-02",
+   "lead_days": 3,
+   "predicted_value": 32.9,
+   "statement": "icon_seamless: max 32.9\u00b0C, Kalaburagi (Gulbarga), Karnataka, 2027-01-02"
+  }
+ ],
+ "raw": {
+  "pune:best_match": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    32.0,
+    32.4,
+    31.8,
+    32.0
+   ],
+   "temperature_2m_min": [
+    19.2,
+    19.8,
+    19.9,
+    20.7
+   ]
+  },
+  "pune:ecmwf_ifs025": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    30.9,
+    31.7,
+    31.9,
+    32.0
+   ],
+   "temperature_2m_min": [
+    18.5,
+    18.8,
+    18.9,
+    19.4
+   ]
+  },
+  "pune:gfs_seamless": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    31.2,
+    32.0,
+    32.5,
+    32.6
+   ],
+   "temperature_2m_min": [
+    20.7,
+    22.5,
+    23.0,
+    23.1
+   ]
+  },
+  "pune:icon_seamless": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    30.5,
+    31.0,
+    31.0,
+    30.4
+   ],
+   "temperature_2m_min": [
+    18.8,
+    18.2,
+    17.8,
+    18.4
+   ]
+  },
+  "kalaburagi:best_match": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    31.5,
+    31.4,
+    31.8,
+    31.6
+   ],
+   "temperature_2m_min": [
+    21.4,
+    21.8,
+    21.9,
+    20.3
+   ]
+  },
+  "kalaburagi:ecmwf_ifs025": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    32.4,
+    32.3,
+    32.4,
+    32.0
+   ],
+   "temperature_2m_min": [
+    21.3,
+    21.8,
+    21.9,
+    20.2
+   ]
+  },
+  "kalaburagi:gfs_seamless": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    32.6,
+    32.8,
+    33.0,
+    33.6
+   ],
+   "temperature_2m_min": [
+    20.0,
+    21.6,
+    21.1,
+    20.3
+   ]
+  },
+  "kalaburagi:icon_seamless": {
+   "time": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "precipitation_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "precipitation_probability_max": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "temperature_2m_max": [
+    33.1,
+    32.9,
+    33.1,
+    32.9
+   ],
+   "temperature_2m_min": [
+    21.6,
+    21.8,
+    21.6,
+    20.7
+   ]
+  }
+ }
+}
